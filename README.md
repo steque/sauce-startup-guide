@@ -40,8 +40,6 @@
 
 ## 页面截图
 
-### 桌面端
-
 | 首页 Hero | 创业预算计算器 |
 |:---:|:---:|
 | ![首页](public/screenshot-home.png) | ![预算](public/screenshot-budget.png) |
@@ -49,14 +47,6 @@
 | OEM 代工指南 | 创业路线图 |
 |:---:|:---:|
 | ![OEM](public/screenshot-oem.png) | ![路线](public/screenshot-roadmap.png) |
-
-### 移动端
-
-| 首页移动端 |
-|:---:|
-| ![移动端](public/screenshot-mobile.png) |
-
-> 💡 截图使用本地开发服务器生成。部署后可在 GitHub Pages 上查看实际效果。
 
 ## 技术栈
 
